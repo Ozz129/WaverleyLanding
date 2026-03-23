@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_vXJKvA7FlswOLf4SUMUmB1VlDO9r",
+  "orgId": "team_d3TbpYMTbGcKYHPj99Fad7Ut",
+  "projectName": "utils",
+  "settings": {
+    "createdAt": 1774289191524,
+    "framework": null,
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}
